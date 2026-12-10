@@ -1,0 +1,167 @@
+/* CS 105 STUDENT STARTER: Add your own CSS rules below. */
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    margin: 0;
+    color: #263445;
+    background-color: #f0f5fa;
+}
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    color: #263445;
+    background-color: #f0f5fa;
+}
+
+/* TODO 1: Header styling */
+header {
+    background-color: #1b365d;
+    color: #ffffff;
+    text-align: center;
+    padding: 2.5rem 1rem;
+}
+
+header h1 {
+    margin: 0 0 0.5rem 0;
+    font-size: 2rem;
+}
+
+.tagline {
+    margin: 0;
+    color: #d9e6f2;
+    font-size: 1.1rem;
+}
+
+/* TODO 2: Navigation links and headings */
+nav {
+    background-color: #10233e;
+    padding: 0.75rem 1rem;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #8ecae6;
+}
+
+h2 {
+    color: #1b365d;
+    border-bottom: 2px solid #d0deeb;
+    padding-bottom: 0.4rem;
+    margin-top: 0;
+}
+
+/* Main container width */
+main {
+    max-width: 960px;
+    margin: 1.5rem auto;
+    padding: 0 1rem;
+}
+
+/* TODO 3: Reusable .panel class for portfolio sections */
+.panel {
+    background-color: #ffffff;
+    border: 1px solid #d0deeb;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+/* About layout with image */
+.about-layout {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+/* TODO 6: Style images so they fit smaller screens */
+.about-layout img {
+    width: 180px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 2px solid #1b365d;
+}
+
+.project-row {
+    display: flex;
+    gap: 1.25rem;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    flex: 1 1 280px;
+    background-color: #f8fbff;
+    border: 1px solid #b8cce0;
+    border-left: 5px solid #1b365d;
+    border-radius: 6px;
+    padding: 1.25rem;
+    margin: 0.25rem 0;
+}
+
+.project-card h3 {
+    margin-top: 0;
+    color: #1b365d;
+}
+
+.interest-list li {
+    margin-bottom: 0.65rem;
+}
+
+footer {
+    text-align: center;
+    padding: 1.5rem 1rem;
+    background-color: #1b365d;
+    color: #ffffff;
+    margin-top: 2rem;
+}
+
+footer a {
+    color: #8ecae6;
+}
+
+@media (max-width: 650px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    .about-layout {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 0.6rem;
+    }
+}.interest-list {
+    display: block;
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    border-radius: 8px;
+    margin: 0.75rem 0 1rem 0;
+
+}
